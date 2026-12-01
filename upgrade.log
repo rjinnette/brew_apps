@@ -11159,3 +11159,156 @@ visual-studio-code  1.144.1       -> 1.146.0
 macdown (disabled)
 {"id":"R44LVOHH3z2n","time":1794766958,"expires":1794810158,"event":"message","topic":"brew","message":"Apps Updated/Upgrades"}
 Already up-to-date.
+Homebrew will now attempt to upgrade casks with `auto_updates true`.
+Disable this behaviour with `HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1`.
+Some casks with `auto_updates true` or `version :latest` may still require `--greedy`,
+`HOMEBREW_UPGRADE_GREEDY` or `HOMEBREW_UPGRADE_GREEDY_CASKS` to be upgraded.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Would upgrade 13 outdated packages
+ada-url             4.0.0_2       -> 4.1.1          (421.3KB)
+nbytes              0.1.4         -> 0.1.5          (13.6KB)
+simdjson            5.1.1         -> 5.2.0          (2.1MB)
+node                26.13.1_1     -> 26.13.1_2      (21.4MB)
+bitwarden-cli       2026.10.1     -> 2026.11.0      (17.9MB)
+gh                  2.104.0       -> 2.105.0        (13.9MB)
+uv                  0.13.8        -> 0.13.9         (15.4MB)
+dav1d               1.5.4         -> 1.5.5          (394.7KB)
+docker-compose      5.7.1         -> 5.8.0          (10.3MB)
+bitwarden           2026.7.0      -> 2026.11.0
+google-chrome       157.0.8103.79 -> 158.0.8127.37
+orion               1.1.3,152     -> 1.1.4,153
+visual-studio-code  1.146.0       -> 1.147.0
+==> 1 Deprecated or disabled package
+macdown (disabled)
+==> Upgrading ada-url
+  4.0.0_2 -> 4.1.1 
+==> Pouring ada-url--4.1.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ada-url/4.1.1: 58 files, 1.3MB
+==> Upgrading nbytes
+  0.1.4 -> 0.1.5 
+==> Pouring nbytes--0.1.5.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/nbytes/0.1.5: 9 files, 73.8KB
+==> Upgrading simdjson
+  5.1.1 -> 5.2.0 
+==> Pouring simdjson--5.2.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/simdjson/5.2.0: 19 files, 10.8MB
+==> Upgrading node
+  26.13.1_1 -> 26.13.1_2 
+==> Pouring node--26.13.1_2.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/node/26.13.1_2: 2,077 files, 75.3MB
+==> Upgrading bitwarden-cli
+  2026.10.1 -> 2026.11.0 
+==> Pouring bitwarden-cli--2026.11.0.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/bitwarden-cli/2026.11.0: 10,136 files, 65.9MB
+==> Upgrading gh
+  2.104.0 -> 2.105.0 
+==> Pouring gh--2.105.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gh/2.105.0: 252 files, 39.6MB
+==> Upgrading uv
+  0.13.8 -> 0.13.9 
+==> Pouring uv--0.13.9.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/uv/0.13.9: 17 files, 34.2MB
+==> Upgrading dav1d
+  1.5.4 -> 1.5.5 
+==> Pouring dav1d--1.5.5.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/dav1d/1.5.5: 16 files, 978.3KB
+==> Upgrading docker-compose
+  5.7.1 -> 5.8.0 
+==> Pouring docker-compose--5.8.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/docker-compose/5.8.0: 8 files, 29MB
+Homebrew will now attempt to upgrade casks with `auto_updates true`.
+Disable this behaviour with `HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1`.
+Some casks with `auto_updates true` or `version :latest` may still require `--greedy`,
+`HOMEBREW_UPGRADE_GREEDY` or `HOMEBREW_UPGRADE_GREEDY_CASKS` to be upgraded.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Cleanup
+Removing: /opt/homebrew/Cellar/nbytes/0.1.4... (9 files, 90.6KB)
+Removing: /opt/homebrew/Cellar/docker-compose/5.7.1... (8 files, 28.6MB)
+Removing: /opt/homebrew/Cellar/dav1d/1.5.4... (16 files, 976.1KB)
+Removing: /opt/homebrew/Cellar/simdjson/5.1.1... (19 files, 10.5MB)
+Removing: /opt/homebrew/Cellar/uv/0.13.8... (17 files, 34MB)
+Removing: /opt/homebrew/Cellar/gh/2.104.0... (245 files, 39.5MB)
+Removing: /opt/homebrew/Cellar/ada-url/4.0.0_2... (56 files, 1.1MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/docker-compose--5.7.1... (10.2MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/docker-compose_bottle_manifest--5.7.1... (13.1KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/dav1d--1.5.4... (393.3KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/simdjson--5.1.1... (2.1MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/dav1d_bottle_manifest--1.5.4... (15KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/simdjson_bottle_manifest--5.1.1... (13.8KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/uv--0.13.8... (15.3MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/uv_bottle_manifest--0.13.8... (16.9KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/ada-url--4.0.0_2... (341.1KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/ada-url_bottle_manifest--4.0.0_2... (29.6KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/gh--2.104.0... (13.8MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/gh_bottle_manifest--2.104.0... (12.6KB)
+Removing: /opt/homebrew/Cellar/bitwarden-cli/2026.10.1... (10,166 files, 56.8MB)
+Removing: /opt/homebrew/Cellar/node/26.13.1_1... (2,077 files, 75.3MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/node--26.13.1_1... (21.4MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/node_bottle_manifest--26.13.1_1... (151.2KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bitwarden-cli--2026.10.1... (14.5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bitwarden-cli_bottle_manifest--2026.10.1... (132.6KB)
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> `brew cleanup` has not been run in the last 30 days, running now...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/lame--4.0... (669.4KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/lame_bottle_manifest--4.0... (23KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/bitwarden--2026.10.0.dmg... (288.2MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/bitwarden--2026.10.2.dmg... (350.7MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/bitwarden--2026.10.3.dmg... (350.7MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/bitwarden--2026.10.4.dmg... (350.7MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/docker-desktop--4.97.0,244584.dmg... (571.5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/google-chrome--157.0.8103.79.dmg... (283MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/orion--1.1.3,152.zip... (224MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/vienna--3.10.8.dmg... (9.3MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/Cask/visual-studio-code--1.146.0... (388.2MB)
+==> Autoremoving 4 unneeded formulae:
+icu4c@78
+libnghttp3
+libngtcp2
+python@3.14
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bootsnap/46e257d0a8e72096b45f5d8e4670a346f960fdf8c166aa1bba27bb2c2a72052e... (824 files, 7.6MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bootsnap/89f781a0ea23972223330841c935ca1b70aa64c7cb99a88bd9470243f7859e10... (841 files, 7.8MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bootsnap/b599f21cdf1f7c1a4a53e48559fcbe0cdd5a46de76354db68574f6aafaf52f30... (837 files, 7.7MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/bootsnap/d643bfa061b34d2638ecbdbc8018f88ea8423f686460396aa2c28f155589680f... (839 files, 7.7MB)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/python@3.14... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/python@3.13... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/python@3.15... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/ca-certificates... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/openssl@4... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/node... (64B)
+Removing: /Users/ryanjinnette/Library/Logs/Homebrew/python@3.11... (64B)
+Removing: /opt/homebrew/var/homebrew/tmp/.caskroom/docker-desktop... (165 files, 2.2GB)
+==> Caveats
+zsh completions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
+==> node
+Single Executable Application is disabled as it doesn't work with shared libnode.
+==> uv
+The following uv executables are shadowed by commands in /Library/Frameworks/Python.framework/Versions/3.12/bin:
+uv
+uvx
+Running these by name will not invoke the version provided by Homebrew
+because the shadowing commands come earlier in your PATH.
+Disable this behaviour by setting `HOMEBREW_NO_PATH_SHADOW_CHECK=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> docker-compose
+Compose is a Docker plugin. For Docker to find the plugin, add "cliPluginsExtraDirs" to ~/.docker/config.json:
+  "cliPluginsExtraDirs": [
+      "/opt/homebrew/lib/docker/cli-plugins"
+  ]
+==> Upgraded 9 outdated packages
+ada-url         4.0.0_2   -> 4.1.1
+nbytes          0.1.4     -> 0.1.5
+simdjson        5.1.1     -> 5.2.0
+node            26.13.1_1 -> 26.13.1_2
+bitwarden-cli   2026.10.1 -> 2026.11.0
+gh              2.104.0   -> 2.105.0
+uv              0.13.8    -> 0.13.9
+dav1d           1.5.4     -> 1.5.5
+docker-compose  5.7.1     -> 5.8.0
+==> 1 Deprecated or disabled package
+macdown (disabled)
+{"id":"Zxlg8GeRivbE","time":1795376957,"expires":1795420157,"event":"message","topic":"brew","message":"Apps Updated/Upgrades"}
+Already up-to-date.

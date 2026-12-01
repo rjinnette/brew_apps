@@ -43,52 +43,6 @@ brew "uv"
 brew "wireguard-tools"
 # JavaScript package manager
 brew "yarn"
-# Sends audio from computer to outputs
-cask "airfoil"
-# Application uninstaller
-cask "appcleaner"
-# Desktop password and login vault
-cask "bitwarden"
-# App to build and share containerised applications and microservices
-cask "docker-desktop"
-# Terminal emulator that uses platform-native UI and GPU acceleration
-cask "ghostty"
-# Web browser
-cask "google-chrome"
-# Open-source video transcoder
-cask "handbrake-app"
-# Menu bar manager
-cask "jordanbaird-ice"
-# Open-source Markdown editor
-cask "macdown"
-# Provides updates to various Microsoft products
-cask "microsoft-auto-update"
-# Meet, chat, call, and collaborate in just one place
-cask "microsoft-teams"
-# VPN client
-cask "mullvad-vpn"
-# WiFi site survey software and WiFi scanner
-cask "netspot"
-# Finds large, unwanted files and deletes them
-cask "omnidisksweeper"
-# WebKit based web browser
-cask "orion"
-# Emoji picker optimised for blind people
-cask "rocket"
-# Team communication and collaboration software
-cask "slack"
-# Mesh VPN based on WireGuard
-cask "tailscale-app"
-# Tool to invert scroll direction for physical scroll wheels
-cask "unnaturalscrollwheels"
-# RSS and Atom reader
-cask "vienna"
-# Open-source code editor
-cask "visual-studio-code"
-# Network protocol analyzer
-cask "wireshark-app"
-# Video communication and virtual meeting platform
-cask "zoom"
 vscode "aaron-bond.better-comments"
 vscode "batisteo.vscode-django"
 vscode "charliermarsh.ruff"
