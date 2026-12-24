@@ -11509,3 +11509,149 @@ bitwarden           2026.7.0   -> 2026.11.0
 visual-studio-code  1.146.0    -> 1.149.0
 ==> 1 Deprecated or disabled package
 macdown (disabled)
+==> Upgrading sqlite
+  3.54.1 -> 3.55.0 
+==> Pouring sqlite--3.55.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sqlite/3.55.0: 13 files, 4.2MB
+==> Upgrading ca-certificates
+  2026-11-05 -> 2026-12-03 
+==> Pouring ca-certificates--2026-12-03.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-12-03: 5 files, 186.2KB
+==> Upgrading openssl@3
+  3.5.9 -> 3.5.10 
+==> Pouring openssl@3--3.5.10.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@3/3.5.10: 7,596 files, 37.3MB
+==> Upgrading libffi
+  3.8.2 -> 3.8.3 
+==> Pouring libffi--3.8.3.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libffi/3.8.3: 18 files, 1.2MB
+==> Upgrading llhttp
+  9.4.4 -> 9.5.0 
+==> Pouring llhttp--9.5.0.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/llhttp/9.5.0: 15 files, 148.3KB
+==> Upgrading simdjson
+  5.3.0 -> 5.4.1 
+==> Pouring simdjson--5.4.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/simdjson/5.4.1: 19 files, 11.4MB
+==> Upgrading gh
+  2.106.0 -> 2.106.1 
+==> Pouring gh--2.106.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gh/2.106.1: 252 files, 40MB
+==> Upgrading mpg123
+  1.33.7 -> 1.34.1 
+==> Pouring mpg123--1.34.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/mpg123/1.34.1: 34 files, 2MB
+==> Upgrading xz
+  5.8.4 -> 5.8.5 
+==> Pouring xz--5.8.5.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/xz/5.8.5: 96 files, 2.7MB
+==> Upgrading uv
+  0.13.10 -> 0.13.13 
+==> Pouring uv--0.13.13.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/uv/0.13.13: 17 files, 34.9MB
+==> Upgrading openssl@4
+  4.1.0 -> 4.1.1 
+==> Pouring openssl@4--4.1.1.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@4/4.1.1: 6,873 files, 24.7MB
+==> Upgrading libgit2
+  1.9.7_2 -> 1.9.7_3 
+==> Pouring libgit2--1.9.7_3.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libgit2/1.9.7_3: 109 files, 5MB
+==> Upgrading sdl3
+  3.4.20 -> 3.4.22 
+==> Pouring sdl3--3.4.22.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sdl3/3.4.22: 103 files, 6.3MB
+==> Upgrading node
+  26.14.0 -> 26.14.0_2 
+==> Pouring node--26.14.0_2.arm64_sequoia.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/node/26.14.0_2: 2,078 files, 74.9MB
+==> Upgrading bitwarden
+  2026.7.0 -> 2026.11.0
+==> Purging files for version 2026.11.0 of Cask bitwarden
+==> Upgrading visual-studio-code
+  1.146.0 -> 1.149.0
+==> Removing launchctl service com.microsoft.VSCode.ShipIt
+==> Backing up App 'Visual Studio Code.app' to '/opt/homebrew/Caskroom/visual-studio-code/1.146.0/Visual Studio Code.app'
+==> Removing App '/Applications/Visual Studio Code.app'
+==> Unlinking Binary '/opt/homebrew/bin/code'
+==> Unlinking Binary '/opt/homebrew/bin/code-tunnel'
+==> Moving App 'Visual Studio Code.app' to '/Applications/Visual Studio Code.app'
+==> Linking Binary 'code' to '/opt/homebrew/bin/code'
+==> Linking Binary 'code-tunnel' to '/opt/homebrew/bin/code-tunnel'
+==> Purging files for version 1.146.0 of Cask visual-studio-code
+🍺  visual-studio-code was successfully upgraded!
+==> Cleanup
+Removing: /opt/homebrew/Cellar/ca-certificates/2026-11-05... (5 files, 196.1KB)
+Removing: /opt/homebrew/Cellar/simdjson/5.3.0... (19 files, 11.4MB)
+Removing: /opt/homebrew/Cellar/uv/0.13.10... (17 files, 34.5MB)
+Removing: /opt/homebrew/Cellar/libffi/3.8.2... (18 files, 1.1MB)
+Removing: /opt/homebrew/Cellar/llhttp/9.4.4... (15 files, 148.1KB)
+Removing: /opt/homebrew/Cellar/mpg123/1.33.7... (34 files, 1.9MB)
+Removing: /opt/homebrew/Cellar/sqlite/3.54.1... (13 files, 5.4MB)
+Removing: /opt/homebrew/Cellar/xz/5.8.4... (96 files, 2.7MB)
+Removing: /opt/homebrew/Cellar/sdl3/3.4.20... (103 files, 6.3MB)
+Removing: /opt/homebrew/Cellar/gh/2.106.0... (252 files, 39.8MB)
+Removing: /opt/homebrew/Cellar/libgit2/1.9.7_2... (109 files, 5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/ca-certificates--2026-11-05... (109.6KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/ca-certificates_bottle_manifest--2026-11-05... (8.1KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/uv--0.13.10... (15.5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/simdjson--5.3.0... (2.3MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/uv_bottle_manifest--0.13.10... (3.4KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/libffi--3.8.2... (313.8KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/simdjson_bottle_manifest--5.3.0... (3.4KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/llhttp--9.4.4... (38.5KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/libffi_bottle_manifest--3.8.2... (3.3KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/llhttp_bottle_manifest--9.4.4... (12.7KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/sqlite--3.54.1... (2.5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/sqlite_bottle_manifest--3.54.1... (22.6KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/mpg123--1.33.7... (651.3KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/mpg123_bottle_manifest--1.33.7... (15.7KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/xz--5.8.4... (789.7KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/sdl3--3.4.20... (1.6MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/xz_bottle_manifest--5.8.4... (14.6KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/sdl3_bottle_manifest--3.4.20... (110.9KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/libgit2--1.9.7_2... (2MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/libgit2_bottle_manifest--1.9.7_2... (40.8KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/gh--2.106.0... (13.9MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/gh_bottle_manifest--2.106.0... (3.3KB)
+Removing: /opt/homebrew/Cellar/openssl@4/4.1.0... (6,869 files, 24.6MB)
+Removing: /opt/homebrew/Cellar/node/26.14.0... (2,078 files, 75.1MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/node--26.14.0... (21.3MB)
+Removing: /opt/homebrew/Cellar/openssl@3/3.5.9... (7,596 files, 37.3MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/node_bottle_manifest--26.14.0... (28.3KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/openssl@4--4.1.0... (11.5MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/openssl@4_bottle_manifest--4.1.0... (19.6KB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/openssl@3--3.5.9... (10.8MB)
+Removing: /Users/ryanjinnette/Library/Caches/Homebrew/openssl@3_bottle_manifest--3.5.9... (20.3KB)
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Caveats
+zsh completions have been installed to:
+  /opt/homebrew/share/zsh/site-functions
+==> uv
+The following uv executables are shadowed by commands in /Library/Frameworks/Python.framework/Versions/3.12/bin:
+uv
+uvx
+Running these by name will not invoke the version provided by Homebrew
+because the shadowing commands come earlier in your PATH.
+Disable this behaviour by setting `HOMEBREW_NO_PATH_SHADOW_CHECK=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> node
+Single Executable Application is disabled as it doesn't work with shared libnode.
+==> Upgraded 15 outdated packages
+sqlite              3.54.1     -> 3.55.0
+ca-certificates     2026-11-05 -> 2026-12-03
+openssl@3           3.5.9      -> 3.5.10
+libffi              3.8.2      -> 3.8.3
+llhttp              9.4.4      -> 9.5.0
+simdjson            5.3.0      -> 5.4.1
+gh                  2.106.0    -> 2.106.1
+mpg123              1.33.7     -> 1.34.1
+xz                  5.8.4      -> 5.8.5
+uv                  0.13.10    -> 0.13.13
+openssl@4           4.1.0      -> 4.1.1
+libgit2             1.9.7_2    -> 1.9.7_3
+sdl3                3.4.20     -> 3.4.22
+node                26.14.0    -> 26.14.0_2
+visual-studio-code  1.146.0    -> 1.149.0
+{"id":"7oCzlBrWVK2c","time":1796753973,"expires":1796797173,"event":"message","topic":"brew","message":"Apps Updated/Upgrades"}
